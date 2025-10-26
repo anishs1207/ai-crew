@@ -1,0 +1,24 @@
+# Core dependencies
+crewai>=0.21.0
+crewai-tools>=0.3.0
+
+# IPython display tools
+ipython>=8.0.0
+
+# Environment variable and system tools
+python-dotenv>=1.0.0
+
+# Optional but helpful for JSON and HTTP requests (if utils uses APIs)
+requests>=2.31.0
+
+# Pretty printing or CLI utilities (for pretty_print_result and similar utils)
+rich>=13.7.0
+
+# For notebook/markdown display (if running in Jupyter)
+jupyter>=1.0.0
+
+# General utilities
+tqdm>=4.66.0
+
+# If utils.py accesses OpenAI
+openai>=1.12.0

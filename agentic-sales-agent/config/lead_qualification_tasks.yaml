@@ -1,0 +1,38 @@
+lead_data_collection:
+  description: >
+    Collect key information about {lead_data[name]} and their company. 
+    Focus on background, company overview, decision-makers, 
+    recent milestones, and potential needs that match our services.
+    Use verified sources and data enrichment techniques.
+  expected_output: >
+    A structured summary of lead and company information including:
+    - Personal details
+    - Job title and relevance
+    - Company background, size, and market presence
+    - Any relevant financial or strategic insights
+  agent: lead_data_agent
+
+cultural_fit_analysis:
+  description: >
+    Evaluate the cultural compatibility between our company and {lead_data[company]}. 
+    Review tone of communication, leadership values, and employee culture. 
+    Identify potential collaboration synergies or red flags.
+  expected_output: >
+    A qualitative report describing:
+    - Cultural values and mission of {lead_data[company]}
+    - Public sentiment and brand perception
+    - Fit score and rationale
+  agent: cultural_fit_agent
+
+lead_scoring_and_validation:
+  description: >
+    Using results from the data collection and cultural fit analysis, 
+    compute a lead score between 0 and 100. 
+    Include criteria and reasoning for the score. 
+    Validate all assumptions and ensure factual accuracy.
+  expected_output: >
+    A structured JSON object containing:
+    - Lead personal information
+    - Company details
+    - Lead score and validation notes
+  agent: scoring_validation_agent

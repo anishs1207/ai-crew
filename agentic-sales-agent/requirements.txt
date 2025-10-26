@@ -1,0 +1,28 @@
+# Core AI and CrewAI dependencies
+crewai
+crewai-tools
+openai
+pydantic
+pyyaml
+
+# Data analysis and visualization
+pandas
+ipython
+notebook
+
+# Web scraping and utilities
+requests
+beautifulsoup4
+
+# Environment variable management
+python-dotenv
+
+# HTML rendering for visualization
+jinja2
+
+# Optional: if you’re running in Jupyter environments
+jupyter
+jupyterlab
+
+# To handle any potential warnings or type checking
+typing-extensions

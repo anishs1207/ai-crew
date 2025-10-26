@@ -1,0 +1,10 @@
+# the env variables:
+agentic-sales-agent/.env
+customer-outreach/.env
+progress-report-crew/.env
+
+# the venv for each of them
+agentic-sales-agent/venv
+customer-outreach/venv
+progress-report-crew/venv
+

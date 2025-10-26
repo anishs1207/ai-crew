@@ -1,0 +1,20 @@
+email_drafting:
+  description: >
+    Using the profile and scoring data for {lead_data[name]}, 
+    create a personalized email introducing our company and offerings. 
+    Reference their latest achievements or challenges to demonstrate 
+    relevance and value.
+  expected_output: >
+    A professional email draft ready for review, 
+    including a compelling subject line and a clear call-to-action.
+  agent: email_content_specialist
+
+engagement_optimization:
+  description: >
+    Review and optimize the drafted email for engagement. 
+    Adjust tone, structure, and phrasing to increase response probability 
+    while maintaining authenticity and personalization.
+  expected_output: >
+    An optimized version of the email with improved readability, 
+    emotional connection, and clarity of purpose.
+  agent: engagement_strategist
