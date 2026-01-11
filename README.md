@@ -4,7 +4,13 @@
 2. Customer outreach
 3. Progress Report Crew
 
-Each crew uses **CrewAI Agents** and **Tasks** defined in YAML configs under the `config/` directory, allowing flexible configuration without modifying code.
+## Certificate:
+
+![alt text](image.png)
+
+---
+
+- Each crew uses **CrewAI Agents** and **Tasks** defined in YAML configs under the `config/` directory, allowing flexible configuration without modifying code.
 
 ---
 
